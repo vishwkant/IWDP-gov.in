@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Intelligent Welfare Distribution &amp; Leakage Prevention Platform - AI-powered government welfare management system by Government of India.">
+  <title>IWDP — Intelligent Welfare Distribution Platform</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            primary: '#2563EB',
+            secondary: '#10B981',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-[#F8FAFC] text-[#1F2937] antialiased">
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="hero" class="relative overflow-hidden">
+    <!-- Background gradient -->
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-900"></div>
+    <!-- Decorative elements -->
+    <div class="absolute inset-0 overflow-hidden">
+      <div class="absolute -top-40 -right-40 w-80 h-80 bg-blue-500/20 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-indigo-500/20 rounded-full blur-3xl"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-400/10 rounded-full blur-3xl"></div>
+      <!-- Grid pattern -->
+      <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle, white 1px, transparent 1px); background-size: 40px 40px;"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 lg:pt-40 lg:pb-28">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Content -->
+        <div class="text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white text-sm px-4 py-1.5 rounded-full mb-6">
+            <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+            AI-Powered Government Platform
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+            Intelligent <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-cyan-300">Welfare</span> Distribution Platform
+          </h1>
+          <p class="text-lg text-blue-100 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+            Empowering citizens with AI-driven welfare scheme discovery, seamless application process, and real-time tracking — while preventing fraud and ensuring transparent governance.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="schemes.html" class="group bg-white text-blue-700 font-semibold px-8 py-3.5 rounded-xl hover:bg-blue-50 transition-all shadow-lg shadow-black/10 flex items-center justify-center gap-2">
+              Explore Schemes
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="register.html" class="bg-white/10 backdrop-blur-sm text-white font-semibold px-8 py-3.5 rounded-xl border border-white/20 hover:bg-white/20 transition-all flex items-center justify-center gap-2">
+              Get Started
+            </a>
+          </div>
+          <!-- Trust badges -->
+          <div class="flex items-center gap-6 mt-10 justify-center lg:justify-start text-blue-200 text-sm">
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              Secure &amp; Verified
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              Fast Processing
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Illustration card -->
+        <div class="hidden lg:block">
+          <div class="relative">
+            <!-- Floating dashboard mockup -->
+            <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-2xl">
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+              </div>
+              <!-- Mini stats -->
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="bg-white/10 rounded-xl p-3">
+                  <p class="text-xs text-blue-200">Active Schemes</p>
+                  <p class="text-2xl font-bold text-white">142</p>
+                </div>
+                <div class="bg-white/10 rounded-xl p-3">
+                  <p class="text-xs text-blue-200">Beneficiaries</p>
+                  <p class="text-2xl font-bold text-white">12.4L</p>
+                </div>
+                <div class="bg-white/10 rounded-xl p-3">
+                  <p class="text-xs text-blue-200">Approval Rate</p>
+                  <p class="text-2xl font-bold text-green-400">78.4%</p>
+                </div>
+                <div class="bg-white/10 rounded-xl p-3">
+                  <p class="text-xs text-blue-200">Fraud Blocked</p>
+                  <p class="text-2xl font-bold text-red-400">234</p>
+                </div>
+              </div>
+              <!-- Mini chart bars -->
+              <div class="bg-white/10 rounded-xl p-3">
+                <p class="text-xs text-blue-200 mb-2">Monthly Applications</p>
+                <div class="flex items-end gap-1 h-16">
+                  <div class="flex-1 bg-blue-400/40 rounded-t" style="height:40%"></div>
+                  <div class="flex-1 bg-blue-400/50 rounded-t" style="height:55%"></div>
+                  <div class="flex-1 bg-blue-400/60 rounded-t" style="height:70%"></div>
+                  <div class="flex-1 bg-blue-400/50 rounded-t" style="height:60%"></div>
+                  <div class="flex-1 bg-blue-400/70 rounded-t" style="height:80%"></div>
+                  <div class="flex-1 bg-blue-400/80 rounded-t" style="height:90%"></div>
+                  <div class="flex-1 bg-cyan-400 rounded-t" style="height:100%"></div>
+                  <div class="flex-1 bg-blue-400/60 rounded-t" style="height:65%"></div>
+                  <div class="flex-1 bg-blue-400/75 rounded-t" style="height:85%"></div>
+                  <div class="flex-1 bg-blue-400/80 rounded-t" style="height:95%"></div>
+                  <div class="flex-1 bg-blue-400/70 rounded-t" style="height:75%"></div>
+                  <div class="flex-1 bg-cyan-400 rounded-t" style="height:100%"></div>
+                </div>
+              </div>
+            </div>
+            <!-- Floating badge -->
+            <div class="absolute -bottom-4 -left-4 bg-white rounded-xl px-4 py-3 shadow-xl flex items-center gap-2">
+              <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center">
+                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-gray-500">Application</p>
+                <p class="text-sm font-semibold text-gray-800">Approved ✓</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave bottom -->
+    <div class="absolute bottom-0 left-0 right-0">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 80h1440V45.62c-120-15-240-22.5-360-22.5s-240 7.5-360 22.5-240 22.5-360 22.5S240 60.62 120 45.62 0 53.12 0 45.62V80z" fill="#F8FAFC"/></svg>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROBLEM STATEMENT
+       ============================================================ -->
+  <section id="about" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="inline-block bg-red-50 text-red-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">The Problem</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Challenges in Welfare Distribution</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto">The current welfare distribution system faces significant challenges that prevent benefits from reaching the intended beneficiaries.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-14 h-14 bg-red-50 rounded-2xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Fund Leakage</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Approximately 30-40% of welfare funds are lost due to leakage, corruption, and inefficient distribution channels.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm" style="transition-delay: 0.1s;">
+          <div class="w-14 h-14 bg-orange-50 rounded-2xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Identity Fraud</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Ghost beneficiaries, duplicate applications, and forged documents siphon welfare funds from genuine citizens.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm" style="transition-delay: 0.2s;">
+          <div class="w-14 h-14 bg-yellow-50 rounded-2xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Processing Delays</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Manual verification processes cause months of delays, leaving vulnerable citizens without timely access to critical benefits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURES SECTION
+       ============================================================ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="inline-block bg-blue-50 text-blue-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Features</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Powered by AI &amp; Modern Technology</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto">Our platform leverages artificial intelligence and cutting-edge technology to transform welfare distribution.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Feature cards -->
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 border border-blue-100">
+          <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">AI Fraud Detection</h3>
+          <p class="text-gray-500 text-sm">Machine learning algorithms detect duplicate applications, identity fraud, and suspicious patterns in real-time.</p>
+        </div>
+
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 border border-green-100" style="transition-delay:0.1s">
+          <div class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Smart Eligibility Check</h3>
+          <p class="text-gray-500 text-sm">Automatically matches citizen profiles with eligible schemes based on income, location, occupation, and demographics.</p>
+        </div>
+
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-purple-50 to-violet-50 rounded-2xl p-6 border border-purple-100" style="transition-delay:0.2s">
+          <div class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Real-time Tracking</h3>
+          <p class="text-gray-500 text-sm">Track application status in real-time from submission to approval with transparent timeline updates.</p>
+        </div>
+
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-amber-50 to-yellow-50 rounded-2xl p-6 border border-amber-100" style="transition-delay:0.3s">
+          <div class="w-12 h-12 bg-amber-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Advanced Analytics</h3>
+          <p class="text-gray-500 text-sm">Comprehensive dashboards for administrators to monitor performance, identify bottlenecks, and optimize distribution.</p>
+        </div>
+
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-rose-50 to-pink-50 rounded-2xl p-6 border border-rose-100" style="transition-delay:0.4s">
+          <div class="w-12 h-12 bg-rose-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Secure &amp; Encrypted</h3>
+          <p class="text-gray-500 text-sm">End-to-end encrypted data with Aadhaar-based verification ensures security and privacy of citizen information.</p>
+        </div>
+
+        <div class="animate-on-scroll card-hover group bg-gradient-to-br from-cyan-50 to-teal-50 rounded-2xl p-6 border border-cyan-100" style="transition-delay:0.5s">
+          <div class="w-12 h-12 bg-cyan-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Mobile Friendly</h3>
+          <p class="text-gray-500 text-sm">Fully responsive design that works seamlessly across all devices — mobile, tablet, and desktop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOW IT WORKS — 3-tab switcher
+       ============================================================ -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="inline-block bg-green-50 text-green-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">How It Works</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Simple Steps for Everyone</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto">Whether you're a citizen, officer, or administrator — the process is designed to be intuitive and efficient.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="flex justify-center mb-10 animate-on-scroll">
+        <div class="inline-flex bg-white rounded-xl p-1 border border-gray-200 shadow-sm" id="how-tabs">
+          <button onclick="switchHowTab('citizen')" data-tab="citizen" class="how-tab-btn px-6 py-2.5 rounded-lg text-sm font-semibold transition-all bg-blue-600 text-white shadow-sm">Citizen</button>
+          <button onclick="switchHowTab('officer')" data-tab="officer" class="how-tab-btn px-6 py-2.5 rounded-lg text-sm font-semibold transition-all text-gray-500 hover:text-gray-700">Officer</button>
+          <button onclick="switchHowTab('admin')" data-tab="admin" class="how-tab-btn px-6 py-2.5 rounded-lg text-sm font-semibold transition-all text-gray-500 hover:text-gray-700">Admin</button>
+        </div>
+      </div>
+
+      <!-- Tab Content: Citizen -->
+      <div id="how-citizen" class="how-tab-content">
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center animate-on-scroll">
+            <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-blue-600 text-2xl font-bold">1</div>
+            <h4 class="font-semibold mb-2">Register</h4>
+            <p class="text-sm text-gray-500">Create your account with basic personal and demographic details.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.1s">
+            <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-blue-600 text-2xl font-bold">2</div>
+            <h4 class="font-semibold mb-2">Discover Schemes</h4>
+            <p class="text-sm text-gray-500">Browse and filter eligible welfare schemes based on your profile.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.2s">
+            <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-blue-600 text-2xl font-bold">3</div>
+            <h4 class="font-semibold mb-2">Apply Online</h4>
+            <p class="text-sm text-gray-500">Submit your application with required documents through our simple form.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.3s">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-green-600 text-2xl font-bold">4</div>
+            <h4 class="font-semibold mb-2">Track &amp; Receive</h4>
+            <p class="text-sm text-gray-500">Track your application status and receive benefits directly in your bank.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content: Officer -->
+      <div id="how-officer" class="how-tab-content hidden">
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center animate-on-scroll">
+            <div class="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl font-bold">1</div>
+            <h4 class="font-semibold mb-2">Review Queue</h4>
+            <p class="text-sm text-gray-500">Access pending applications assigned to your district and department.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.1s">
+            <div class="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl font-bold">2</div>
+            <h4 class="font-semibold mb-2">Verify Documents</h4>
+            <p class="text-sm text-gray-500">AI assists in document verification and highlights potential issues.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.2s">
+            <div class="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl font-bold">3</div>
+            <h4 class="font-semibold mb-2">Approve / Reject</h4>
+            <p class="text-sm text-gray-500">Make informed decisions with AI fraud scores and verification results.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.3s">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-green-600 text-2xl font-bold">4</div>
+            <h4 class="font-semibold mb-2">Track Metrics</h4>
+            <p class="text-sm text-gray-500">Monitor your processing speed, approval rates, and performance metrics.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content: Admin -->
+      <div id="how-admin" class="how-tab-content hidden">
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center animate-on-scroll">
+            <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl font-bold">1</div>
+            <h4 class="font-semibold mb-2">Monitor Dashboard</h4>
+            <p class="text-sm text-gray-500">Get a bird's-eye view of all applications, approvals, and fraud reports.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.1s">
+            <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl font-bold">2</div>
+            <h4 class="font-semibold mb-2">Analyze Trends</h4>
+            <p class="text-sm text-gray-500">Deep-dive into district performance, scheme effectiveness, and disbursement data.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.2s">
+            <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl font-bold">3</div>
+            <h4 class="font-semibold mb-2">Detect Fraud</h4>
+            <p class="text-sm text-gray-500">AI-powered fraud detection alerts with severity levels and investigation tools.</p>
+          </div>
+          <div class="text-center animate-on-scroll" style="transition-delay:0.3s">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 text-green-600 text-2xl font-bold">4</div>
+            <h4 class="font-semibold mb-2">Optimize Policy</h4>
+            <p class="text-sm text-gray-500">Use data-driven insights to improve welfare scheme design and distribution.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATISTICS
+       ============================================================ -->
+  <section class="py-20 bg-gradient-to-br from-blue-600 to-indigo-700 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle, white 1px, transparent 1px); background-size: 30px 30px;"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Platform Impact</h2>
+        <p class="text-blue-200 max-w-2xl mx-auto">Real numbers that demonstrate the scale and effectiveness of our welfare distribution platform.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center animate-on-scroll">
+          <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2" data-counter="142">0</div>
+          <p class="text-blue-200 font-medium">Active Schemes</p>
+        </div>
+        <div class="text-center animate-on-scroll" style="transition-delay:0.1s">
+          <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2" data-counter="1247890">0</div>
+          <p class="text-blue-200 font-medium">Total Beneficiaries</p>
+        </div>
+        <div class="text-center animate-on-scroll" style="transition-delay:0.2s">
+          <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2" data-counter="739">0</div>
+          <p class="text-blue-200 font-medium">Districts Covered</p>
+        </div>
+        <div class="text-center animate-on-scroll" style="transition-delay:0.3s">
+          <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2" data-counter-prefix="₹" data-counter="12450" data-counter-suffix=" Cr">₹0 Cr</div>
+          <p class="text-blue-200 font-medium">Amount Disbursed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AI SECTION
+       ============================================================ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="animate-on-scroll">
+          <span class="inline-block bg-purple-50 text-purple-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">AI Technology</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">AI-Powered Fraud Prevention</h2>
+          <p class="text-gray-500 mb-6 leading-relaxed">Our platform uses advanced machine learning models trained on historical welfare data to identify fraudulent applications before they are approved.</p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm">Duplicate Detection</h4>
+                <p class="text-sm text-gray-500">Cross-references Aadhaar, PAN, and biometric data to flag duplicate applications.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm">Income Verification</h4>
+                <p class="text-sm text-gray-500">Validates declared income against IT returns and other government databases.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm">Document Authenticity</h4>
+                <p class="text-sm text-gray-500">AI scans uploaded documents for signs of digital tampering or forgery.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-sm">Pattern Analysis</h4>
+                <p class="text-sm text-gray-500">Detects unusual application patterns across districts and time periods.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- AI Visual -->
+        <div class="animate-on-scroll">
+          <div class="bg-gradient-to-br from-purple-50 to-blue-50 rounded-2xl p-8 border border-purple-100">
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 mb-4">
+              <div class="flex items-center justify-between mb-4">
+                <h4 class="font-semibold text-sm">Fraud Detection Score</h4>
+                <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Low Risk</span>
+              </div>
+              <div class="w-full bg-gray-100 rounded-full h-3 mb-2">
+                <div class="bg-gradient-to-r from-green-400 to-green-500 h-3 rounded-full" style="width: 15%"></div>
+              </div>
+              <p class="text-xs text-gray-500">Risk Score: 15/100</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                <p class="text-xs text-gray-500 mb-1">Aadhaar Match</p>
+                <p class="text-lg font-bold text-green-600">✓ Verified</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                <p class="text-xs text-gray-500 mb-1">Income Check</p>
+                <p class="text-lg font-bold text-green-600">✓ Valid</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                <p class="text-xs text-gray-500 mb-1">Duplicate Check</p>
+                <p class="text-lg font-bold text-green-600">✓ Unique</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
+                <p class="text-xs text-gray-500 mb-1">Document Scan</p>
+                <p class="text-lg font-bold text-green-600">✓ Authentic</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFITS
+       ============================================================ -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="inline-block bg-green-50 text-green-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Benefits</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Benefits for Everyone</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Citizens -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-4">For Citizens</h3>
+          <ul class="space-y-3 text-sm text-gray-500">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Easy scheme discovery</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Online application process</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Real-time tracking</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Direct bank transfers</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> No middlemen required</li>
+          </ul>
+        </div>
+        <!-- Officers -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm" style="transition-delay:0.1s">
+          <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-4">For Officers</h3>
+          <ul class="space-y-3 text-sm text-gray-500">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> AI-assisted verification</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Streamlined workflow</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Fraud alerts &amp; flags</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Performance metrics</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Reduced paperwork</li>
+          </ul>
+        </div>
+        <!-- Government -->
+        <div class="animate-on-scroll card-hover bg-white rounded-2xl p-8 border border-gray-100 shadow-sm" style="transition-delay:0.2s">
+          <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="text-lg font-semibold mb-4">For Government</h3>
+          <ul class="space-y-3 text-sm text-gray-500">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> 40% reduction in leakage</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Data-driven decisions</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Transparent governance</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Cost savings</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Better policy planning</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="inline-block bg-gray-100 text-gray-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">FAQ</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+      </div>
+      <div class="space-y-3" id="faq-list">
+        <!-- FAQ items rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section id="contact" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12">
+        <div class="animate-on-scroll">
+          <span class="inline-block bg-blue-50 text-blue-600 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">Contact Us</span>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">Get in Touch</h2>
+          <p class="text-gray-500 mb-8">Have questions about the platform or need assistance? Our support team is here to help you.</p>
+          <div class="space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold">Email</p>
+                <p class="text-sm text-gray-500">support@iwdp.gov.in</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold">Helpline</p>
+                <p class="text-sm text-gray-500">1800-XXX-XXXX (Toll Free)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold">Address</p>
+                <p class="text-sm text-gray-500">Ministry of Electronics &amp; IT, New Delhi, India - 110001</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="animate-on-scroll">
+          <form class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm" onsubmit="event.preventDefault(); showToast('Message sent successfully!', 'success');">
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5">Full Name</label>
+                <input type="text" placeholder="Enter your name" class="form-input w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none" required>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5">Email</label>
+                <input type="email" placeholder="you@email.com" class="form-input w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none" required>
+              </div>
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium text-gray-700 mb-1.5">Subject</label>
+              <input type="text" placeholder="How can we help?" class="form-input w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none" required>
+            </div>
+            <div class="mb-6">
+              <label class="block text-sm font-medium text-gray-700 mb-1.5">Message</label>
+              <textarea rows="4" placeholder="Write your message here..." class="form-input w-full border border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none resize-none" required></textarea>
+            </div>
+            <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-3 rounded-xl hover:bg-blue-700 transition-all shadow-sm hover:shadow-md">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+       ============================================================ -->
+  <section class="py-16 bg-gradient-to-r from-blue-600 to-indigo-700 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle, white 1px, transparent 1px); background-size: 30px 30px;"></div>
+    <div class="relative max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Access Your Welfare Benefits?</h2>
+      <p class="text-blue-200 mb-8 max-w-2xl mx-auto">Join millions of citizens who are already benefiting from our AI-powered welfare distribution platform.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="register.html" class="bg-white text-blue-700 font-semibold px-8 py-3.5 rounded-xl hover:bg-blue-50 transition-all shadow-lg">Get Started — It's Free</a>
+        <a href="schemes.html" class="bg-white/10 text-white font-semibold px-8 py-3.5 rounded-xl border border-white/20 hover:bg-white/20 transition-all">Browse Schemes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared JS -->
+  <script src="shared.js"></script>
+  <script>
+    /* ── Initialize navbar &amp; footer ─────────────────────────── */
+    renderNavbar('Home');
+    renderFooter();
+
+    /* ── FAQ Accordion ──────────────────────────────────────── */
+    const faqs = [
+      { q: 'Who can use this platform?', a: 'Any Indian citizen can register and apply for welfare schemes. Government officers and administrators also use the platform to manage applications and monitor analytics.' },
+      { q: 'Is there a fee for using the platform?', a: 'No, the platform is completely free for citizens. There is no fee for registration, application, or tracking.' },
+      { q: 'How does AI detect fraud?', a: 'Our AI system uses machine learning to analyze application patterns, cross-reference Aadhaar data, verify income declarations, and scan documents for authenticity. Suspicious applications are flagged for manual review.' },
+      { q: 'How long does application processing take?', a: 'With AI-assisted verification, most applications are processed within 7-14 business days, compared to the traditional 2-3 months.' },
+      { q: 'What documents are required to apply?', a: 'Required documents vary by scheme but typically include Aadhaar Card, Income Certificate, Bank Passbook, and scheme-specific documents. The exact list is shown on each scheme page.' },
+      { q: 'Can I track my application status?', a: 'Yes! Once you submit an application, you can track its real-time status on the Track Status page, including officer remarks and timeline updates.' },
+    ];
+    const faqList = document.getElementById('faq-list');
+    faqs.forEach((faq, i) => {
+      const item = document.createElement('div');
+      item.className = 'animate-on-scroll bg-white rounded-xl border border-gray-100 overflow-hidden';
+      item.innerHTML = `
+        <button class="faq-toggle w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors" onclick="this.parentElement.classList.toggle('faq-open'); this.querySelector('.faq-icon').classList.toggle('rotate-180');">
+          <span class="font-semibold text-sm text-gray-800 pr-4">${faq.q}</span>
+          <svg class="faq-icon w-5 h-5 text-gray-400 flex-shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="faq-answer overflow-hidden max-h-0 transition-all duration-300">
+          <p class="text-sm text-gray-500 px-5 pb-5 leading-relaxed">${faq.a}</p>
+        </div>`;
+      faqList.appendChild(item);
+    });
+    // FAQ open/close CSS
+    const faqStyle = document.createElement('style');
+    faqStyle.textContent = `.faq-open .faq-answer { max-height: 200px; }`;
+    document.head.appendChild(faqStyle);
+
+    /* ── How It Works Tab Switcher ──────────────────────────── */
+    function switchHowTab(tab) {
+      document.querySelectorAll('.how-tab-content').forEach(el => el.classList.add('hidden'));
+      document.getElementById('how-' + tab).classList.remove('hidden');
+      document.querySelectorAll('.how-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-blue-600', 'text-white', 'shadow-sm');
+        btn.classList.add('text-gray-500');
+      });
+      const activeBtn = document.querySelector(`[data-tab="${tab}"]`);
+      activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow-sm');
+      activeBtn.classList.remove('text-gray-500');
+      // Re-trigger animations
+      document.getElementById('how-' + tab).querySelectorAll('.animate-on-scroll').forEach(el => {
+        el.classList.remove('animate-visible');
+        setTimeout(() => el.classList.add('animate-visible'), 50);
+      });
+    }
+
+    /* ── Counter Animation ──────────────────────────────────── */
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.counter);
+          const prefix = el.dataset.counterPrefix || '';
+          const suffix = el.dataset.counterSuffix || '';
+          const start = performance.now();
+          const duration = 2000;
+          function update(now) {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = Math.floor(eased * target);
+            el.textContent = prefix + current.toLocaleString('en-IN') + suffix;
+            if (progress < 1) requestAnimationFrame(update);
+          }
+          requestAnimationFrame(update);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-counter]').forEach(el => counterObserver.observe(el));
+
+    /* ── Smooth Scroll ──────────────────────────────────────── */
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+  </script>
+</body>
+</html>
